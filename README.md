@@ -9,6 +9,6 @@
 📔 - Desenvolvendo um blog pessoal - *Python e HTML*.
 
 ### Contato:
-*E-mail*: manuelasepulvida0gnmial.com
+*E-mail*: manuelasepulvida0gnmail.com
 
 *LinkedIn*: (https://www.linkedin.com/in/manuela-sepulvida-57686642a/)
